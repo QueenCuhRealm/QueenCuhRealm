@@ -1,16 +1,13 @@
-## Hi there 👋
+## hi, QueenCuhRealm here 👋
 
-<!--
-**QueenCuhRealm/QueenCuhRealm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data enthusiast turning messy datasets into clear, actionable stories. Based in Singapore.
 
-Here are some ideas to get you started:
+- 💬 Ask me about DuckDB
+- 🤔 Thinking about data engineering
+- 🚀 Interested in analytics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=QueenCuhRealm&layout=compact&langs_count=8&hide_border=true&theme=dracula" alt="Top languages" />
+
+<img width="99%" src="https://github-readme-activity-graph.vercel.app/graph?username=QueenCuhRealm&hide_border=true&theme=xcode" alt="Contribution graph" />
+
+<img src="https://img.shields.io/badge/SQL-2dd4bf?style=for-the-badge&logoColor=white" alt="SQL" /> <img src="https://img.shields.io/badge/Python-2dd4bf?style=for-the-badge&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/DuckDB-2dd4bf?style=for-the-badge&logoColor=white" alt="DuckDB" /> <img src="https://img.shields.io/badge/Pandas-2dd4bf?style=for-the-badge&logoColor=white" alt="Pandas" />
